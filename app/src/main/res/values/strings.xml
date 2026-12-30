@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PulseFPS</string>
+    <string name="nav_boost">Boost</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_history">Logs</string>
+</resources>

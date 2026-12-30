@@ -1,0 +1,6 @@
+{
+  "name": "PulseFPS",
+  "description": "Mobile gaming FPS booster, lag reducer, live frame-rate benchmark, network ping analyzer, and device performance optimizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

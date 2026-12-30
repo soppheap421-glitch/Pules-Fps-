@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF090C10</color>
+    <color name="turbo_emerald">#FF00E676</color>
+    <color name="telemetry_cyan">#FF00D4FF</color>
+</resources>
